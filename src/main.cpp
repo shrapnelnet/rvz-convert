@@ -54,7 +54,7 @@ int main(const int argc, char *argv[]) {
     std::system(folderCommand.c_str());
 
     // convert iso to WBFS using wit
-    auto witCommand = std::format("wit cp tmp.iso \"{} [{}]\"/[{}].wbfs", filename, id, id);
+    auto witCommand = std::format("wit cp tmp.iso \"{} [{}]\"/{}.wbfs", filename, id, id);
     std::system(witCommand.c_str());
 
     // remove temporary iso
